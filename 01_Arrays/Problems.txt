@@ -1,0 +1,1 @@
+Q1. Given an integer array arr, reverse the elements of the array in-place using the two-pointer method. You must do this without allocating a second array.
