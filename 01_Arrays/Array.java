@@ -6,6 +6,9 @@ public class Array {
         Integer[] reverseArr = reverseArray(nums);
 
         System.out.println(Arrays.toString(reverseArr));
+
+        nums = new Integer[] {10, 20, 30, 40, 50};
+        System.out.println(linearSearch(nums, 40));
     }
 
     public static Integer[] reverseArray(Integer[] arr) {
@@ -19,6 +22,16 @@ public class Array {
         }
 
         return arr;
+    }
+
+    public static <T> int linearSearch(T[] arr, T target) {
+        for(int i = 0; i <= arr.length; i++) {
+            if(arr[i] == target) {
+                return i;
+            }
+        }
+
+        return -1;
     }
 
     public static <T> void swap(T[] arr, int i, int j) {
