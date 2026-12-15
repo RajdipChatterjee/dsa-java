@@ -9,6 +9,9 @@ public class Array {
 
         nums = new Integer[] {10, 20, 30, 40, 50};
         System.out.println(linearSearch(nums, 40));
+
+        int[] nums2 = new int[] {8, 3, 6, 1, 9, 2};
+        System.out.println(Arrays.toString(findMaxAndMin(nums2)));
     }
 
     public static Integer[] reverseArray(Integer[] arr) {
@@ -25,7 +28,7 @@ public class Array {
     }
 
     public static <T> int linearSearch(T[] arr, T target) {
-        for(int i = 0; i <= arr.length; i++) {
+        for(int i = 0; i <= arr.length-1; i++) {
             if(arr[i] == target) {
                 return i;
             }
@@ -38,5 +41,21 @@ public class Array {
         T temp = arr[i];
         arr[i] = arr[j];
         arr[j] = temp;
+    }
+
+    public static int[] findMaxAndMin(int[] arr) {
+        if (arr.length < 1) return new int[] {-1, -1};
+        int min = 0, max = 0;
+        for(int i = 0; i <= arr.length-1; i++) {
+            if (arr[i] < arr[min]) {
+                min = i;
+            }
+
+            if(arr[i] > arr[max]) {
+                max = i;
+            }
+        }
+
+        return new int[] {arr[min], arr[max]};
     }
 }
