@@ -12,6 +12,7 @@ public class Array {
 
         int[] nums2 = new int[] {8, 3, 6, 1, 9, 2};
         System.out.println(Arrays.toString(findMaxAndMin(nums2)));
+        System.out.println(sum(nums2));
     }
 
     public static Integer[] reverseArray(Integer[] arr) {
@@ -57,5 +58,14 @@ public class Array {
         }
 
         return new int[] {arr[min], arr[max]};
+    }
+
+    public static int sum(int[] arr) {
+        int sum = 0;
+        for(int ele : arr) {
+            sum += ele;
+        }
+
+        return sum;
     }
 }
