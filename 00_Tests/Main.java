@@ -7,5 +7,10 @@ public class Main {
 
         IntBinaryOperator add = (m, n) -> m + n;
         System.out.println(add.applyAsInt(4, 5));
+        System.out.println(product(3, 6));
+    }
+
+    public static int product(int a, int b) {
+        return a * b;
     }
 }
