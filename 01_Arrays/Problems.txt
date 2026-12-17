@@ -1,4 +1,10 @@
+1D Array Problems
+
 Q1. Given an integer array arr, reverse the elements of the array in-place using the two-pointer method. You must do this without allocating a second array.
 Q2. Find the target element using linear search in an array.
 Q3. Find the maximum and minimum elements in an array.
 Q4. Write a program to separate odd and even integers into separate arrays.
+
+2D Array Problems
+
+Q1. Print matrix
